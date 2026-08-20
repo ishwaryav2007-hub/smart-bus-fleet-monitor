@@ -1,0 +1,19 @@
+.cache/
+__pycache__/
+*.pyc
+
+.vscode/
+
+runs/
+
+buses.db
+
+*.pt
+
+license plate detection*/
+
+.env
+.venv/
+venv/
+
+.DS_Store

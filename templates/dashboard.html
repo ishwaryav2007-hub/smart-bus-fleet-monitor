@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Bus Attendance Dashboard</title>
+
+    <meta http-equiv="refresh" content="3">
+    <meta http-equiv="Cache-Control" content="no-cache">
+
+
+
+    <style>
+        body{
+            font-family: Arial;
+            margin:30px;
+        }
+
+        table{
+            width:100%;
+            border-collapse: collapse;
+        }
+
+        th,td{
+            border:1px solid black;
+            padding:10px;
+            text-align:center;
+        }
+
+        th{
+            background:#ddd;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Bus Attendance Dashboard</h1>
+
+<table>
+
+<tr>
+    <th>Bus Number</th>
+    <th>Route</th>
+    <th>Last Entry</th>
+</tr>
+
+{% for bus in buses %}
+<tr>
+    <td>{{ bus[0] }}</td>
+    <td>{{ bus[1] }}</td>
+    <td>{{ bus[2] }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+
+</body>
+</html>
